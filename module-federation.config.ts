@@ -1,7 +1,8 @@
 export const mfConfig = {
 	name: 'pdp',
+	filename: 'remoteEntry.js',
 	exposes: {
-		'./App': './src/App.jsx',
+		'./Header': './src/Header.jsx',
 	},
 	shared: {
 		react: {
